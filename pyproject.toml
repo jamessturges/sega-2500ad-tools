@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=64.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sega-2500ad-tools"
+version = "0.1.0"
+description = "Python utilities and notes for historical 2500 A.D. 68000 / Sega Mega Drive build archives."
+readme = "README.md"
+authors = [{name = "James Sturges"}]
+license = {text = "MIT"}
+requires-python = ">=3.9"
+keywords = [
+    "sega",
+    "mega-drive",
+    "sega-genesis",
+    "2500ad",
+    "68000",
+    "m68k",
+    "x68k",
+    "l68k",
+    "makbin",
+    "intel-hex",
+    "video-game-preservation",
+    "retro-computing",
+    "srec",
+    "emu2",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Build Tools",
+    "Topic :: System :: Archiving",
+]
+
+[project.urls]
+Homepage = "https://github.com/jamessturges/sega-2500ad-tools"
+Repository = "https://github.com/jamessturges/sega-2500ad-tools"
+Issues = "https://github.com/jamessturges/sega-2500ad-tools/issues"
+
+[project.scripts]
+sega2500ad = "sega2500ad.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

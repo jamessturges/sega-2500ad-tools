@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.DS_Store
+.venv/
+
+# Guardrails against accidentally committing proprietary binaries or ROMs
+*.EXE
+*.exe
+*.COM
+*.com
+*.gen
+*.smd
+*.rom
+local/
+archive/
+roms/
